@@ -1,0 +1,56 @@
+{
+    "130156|May-Ago 2013": {
+        "matricula": "130156",
+        "periodo_label": "May-Ago 2013",
+        "tipo_override": "OFICIAL",
+        "cohorte_override": 0,
+        "motivo": "prueba",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:25:03+00:00"
+    },
+    "130349|May-Ago 2020": {
+        "matricula": "130349",
+        "periodo_label": "May-Ago 2020",
+        "tipo_override": "OFICIAL",
+        "cohorte_override": 0,
+        "motivo": "Reinscripcion\r\n",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:14:49+00:00"
+    },
+    "130011|May-Ago 2013": {
+        "matricula": "130011",
+        "periodo_label": "May-Ago 2013",
+        "tipo_override": "EXTEMPORANEA",
+        "cohorte_override": 0,
+        "motivo": ".",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:44:59+00:00"
+    },
+    "130016|May-Ago 2013": {
+        "matricula": "130016",
+        "periodo_label": "May-Ago 2013",
+        "tipo_override": "EXTEMPORANEA",
+        "cohorte_override": 1,
+        "motivo": ".",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:45:11+00:00"
+    },
+    "130020|May-Ago 2013": {
+        "matricula": "130020",
+        "periodo_label": "May-Ago 2013",
+        "tipo_override": "EXTEMPORANEA",
+        "cohorte_override": 0,
+        "motivo": ".",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:45:22+00:00"
+    },
+    "130033|May-Ago 2013": {
+        "matricula": "130033",
+        "periodo_label": "May-Ago 2013",
+        "tipo_override": "EXTEMPORANEA",
+        "cohorte_override": 0,
+        "motivo": ".",
+        "usuario": "admin",
+        "updated_at": "2025-08-19T15:45:44+00:00"
+    }
+}
